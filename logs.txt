@@ -1,0 +1,6 @@
+INFO User logged in successfully
+WARNING Failed login attempt from IP 192.168.1.10
+INFO File accessed by user
+ERROR Unauthorized access detected
+WARNING Multiple failed login attempts
+INFO System running normally
